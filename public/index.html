@@ -1,0 +1,85 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PIC | Joback Calculator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div id="loginPage" class="login-container">
+    <div class="login-card">
+      <div class="logo">PIC</div>
+      <h1>Welcome to PIC ✨</h1>
+      <p>Procédés et Ingénierie Chimique</p>
+
+      <div class="star">✦ ✧ ★ ✧ ✦</div>
+
+      <form id="loginForm">
+        <input id="accessKey" type="password"
+          placeholder="Enter your access key" required>
+        <button type="submit">ENTER THE WEBSITE</button>
+      </form>
+
+      <p id="loginMessage" class="message"></p>
+    </div>
+  </div>
+
+  <main id="mainPage" class="hidden">
+    <header>
+      <div class="brand">PIC ✦</div>
+      <button id="logoutButton" class="logout">Logout</button>
+    </header>
+
+    <section class="welcome">
+      <h1>Hello User ✨</h1>
+      <p>Welcome to your chemical engineering space</p>
+      <div class="star">★ ✧ ★ ✧ ★</div>
+    </section>
+
+    <section class="calculator">
+      <h2>Joback Calculator</h2>
+      <p>Estimate the normal boiling point of a molecule.</p>
+
+      <form id="jobackForm">
+        <label for="smiles">Molecular structure (SMILES)</label>
+        <input id="smiles" type="text"
+          placeholder="Example: CCO" required>
+        <button type="submit" id="calculateButton">
+          Calculate Boiling Point
+        </button>
+      </form>
+
+      <p id="loading" class="hidden">Calculation in progress...</p>
+      <p id="errorMessage" class="error"></p>
+
+      <div id="results" class="results hidden">
+        <h3>Prediction Results ✨</h3>
+        <p><strong>SMILES:</strong> <span id="resultSmiles"></span></p>
+        <div class="result-grid">
+          <div class="result-box">
+            <span>Temperature (K)</span>
+            <strong id="resultK"></strong>
+          </div>
+          <div class="result-box">
+            <span>Temperature (°C)</span>
+            <strong id="resultC"></strong>
+          </div>
+        </div>
+        <p><strong>Method:</strong> Joback</p>
+        <p><strong>Reference pressure:</strong> Approximately 1 atm</p>
+        <p><strong>Type:</strong> Empirical estimation</p>
+      </div>
+    </section>
+
+    <footer>
+      PIC – Procédés et Ingénierie Chimique
+      <br>Joback Method | 2026
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

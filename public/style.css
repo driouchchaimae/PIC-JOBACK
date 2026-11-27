@@ -1,0 +1,200 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #fff0f5, #f8dce9);
+  color: #633c52;
+  min-height: 100vh;
+}
+
+.hidden {
+  display: none !important;
+}
+
+.login-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.login-card {
+  background: white;
+  width: 100%;
+  max-width: 430px;
+  padding: 45px 35px;
+  text-align: center;
+  border-radius: 25px;
+  box-shadow: 0 10px 40px #d99bbd55;
+}
+
+.logo {
+  background: #edb7d0;
+  color: white;
+  font-size: 38px;
+  font-weight: bold;
+  width: 90px;
+  height: 90px;
+  line-height: 90px;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+}
+
+h1 {
+  color: #b96c96;
+  margin-bottom: 12px;
+}
+
+.login-card p, .welcome p {
+  color: #997489;
+  margin: 12px 0;
+}
+
+.star {
+  color: #d88bb2;
+  font-size: 25px;
+  margin: 22px 0;
+}
+
+input {
+  width: 100%;
+  padding: 15px;
+  border: 1px solid #edc4d8;
+  border-radius: 12px;
+  margin: 12px 0;
+  outline: none;
+  font-size: 15px;
+  background: #fffafd;
+}
+
+input:focus {
+  border-color: #d98ab1;
+  box-shadow: 0 0 5px #edb7d0;
+}
+
+button {
+  width: 100%;
+  padding: 15px;
+  background: #d98ab1;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #bd6e98;
+  transform: translateY(-2px);
+}
+
+.message, .error {
+  color: #bd466e;
+  margin-top: 15px;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 8%;
+  background: white;
+  box-shadow: 0 3px 15px #d99bbd33;
+}
+
+.brand {
+  font-size: 27px;
+  font-weight: bold;
+  color: #c778a0;
+}
+
+.logout {
+  width: auto;
+  padding: 10px 22px;
+}
+
+.welcome {
+  text-align: center;
+  padding: 55px 15px 30px;
+}
+
+.calculator {
+  background: white;
+  max-width: 750px;
+  margin: 20px auto 50px;
+  padding: 35px;
+  border-radius: 22px;
+  box-shadow: 0 10px 35px #d99bbd33;
+}
+
+.calculator h2 {
+  color: #bd7098;
+  margin-bottom: 12px;
+}
+
+.calculator label {
+  display: block;
+  margin-top: 25px;
+  font-weight: 600;
+}
+
+.results {
+  margin-top: 30px;
+  padding: 25px;
+  background: #fff2f8;
+  border-radius: 16px;
+  line-height: 2;
+}
+
+.results h3 {
+  color: #bd7098;
+  margin-bottom: 15px;
+}
+
+.result-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin: 20px 0;
+}
+
+.result-box {
+  background: white;
+  padding: 20px;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.result-box span {
+  display: block;
+  font-size: 13px;
+}
+
+.result-box strong {
+  color: #bd7098;
+  font-size: 25px;
+}
+
+footer {
+  text-align: center;
+  padding: 25px;
+  color: #997489;
+}
+
+@media (max-width: 550px) {
+  .calculator {
+    margin: 15px;
+    padding: 22px;
+  }
+
+  .result-grid {
+    grid-template-columns: 1fr;
+  }
+}
