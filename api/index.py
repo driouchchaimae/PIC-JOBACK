@@ -1,6 +1,3 @@
-
-
-import os
 import json
 from http.server import BaseHTTPRequestHandler
 from thermo.group_contribution.joback import Joback
@@ -13,21 +10,9 @@ class handler(BaseHTTPRequestHandler):
             length = int(self.headers.get("Content-Length", 0))
             data = json.loads(self.rfile.read(length))
 
-            access_key = os.environ.get("PIC_ACCESS_KEY")
-
-            if not access_key or data.get("key") != access_key:
-                return self.send_json(401, {
-                    "error": "Clé d'accès incorrecte."
-                })
-
             action = data.get("action")
 
-            if action == "login":
-                return self.send_json(200, {
-                    "success": True,
-                    "message": "Connexion réussie."
-                })
-
+            # Calcul Joback sans clé d'accès
             if action != "calculate":
                 return self.send_json(400, {
                     "error": "Action invalide."
@@ -76,9 +61,18 @@ class handler(BaseHTTPRequestHandler):
 
     def send_json(self, status, data):
         body = json.dumps(data).encode("utf-8")
+
         self.send_response(status)
         self.send_header("Content-Type", "application/json")
         self.send_header("Cache-Control", "no-store")
         self.send_header("Content-Length", str(len(body)))
         self.end_headers()
+
         self.wfile.write(body)
+
+
+
+
+            
+                    
+                   
